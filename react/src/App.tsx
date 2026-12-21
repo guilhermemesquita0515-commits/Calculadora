@@ -1,12 +1,7 @@
-import "./App.css"
+import { Calculadora } from "./components/Calculadora"
 
-function App() {
-  
+export default function App(){
   return (
-    <div>
-      <h1>Test</h1>
-    </div>
+    <Calculadora/>
   )
 }
-
-export default App
